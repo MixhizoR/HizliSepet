@@ -1,3 +1,28 @@
 <resources>
     <string name="app_name">HizliSepet</string>
+    <string name="login_button">Giriş yap</string>
+    <string name="username_hint">Kullanıcı Adı</string>"
+    <string name="password_hint">Şifre</string>
+    <string name="password_confirm_hint">Şifre Tekrarı</string>
+    <string name="signup_redirection">Hesabınız yok mu? Kayıt olun</string>
+    <string name="login_redirection">Hesabınız var mı? Giriş yapın</string>
+    <string name="signup_button">Kayıt ol</string>
+    <string name="error_empty_fields">Lütfen tüm alanları doldurun</string>
+    <string name="error_password_mismatch">Şifreler eşleşmiyor</string>
+    <string name="success_register">Kayıt başarılı! Giriş ekranına yönlendiriliyorsunuz…</string>
+    <string name="menu_add">Ürün ekle</string>
+    <string name="menu_home">Ana sayfa</string>
+    <string name="menu_cart">Sepet</string>
+    <string name="menu_profile">Profil</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="hint_product_name">Ürün adı</string>
+    <string name="hint_quantity">Ürün adedi</string>
+    <string name="hint_price">Ürün fiyatı</string>
+    <string name="btn_save">Ürünü ekle</string>
+    <string name="txtAddProduct">Ürün ekleme sayfası</string>
+    <string name="success_add_product">Ürün Ekleme Başarılı!</string>
+    <string name="error_db_insert">Veri tabanı hatası</string>
+    <string name="error_invalid_format">Lütfen geçerli değerler giriniz</string>
+    <string name="error_invalid_credentials">Kullanıcı adı ya da şifre yanlış!</string>
 </resources>
